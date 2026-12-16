@@ -25,7 +25,7 @@ interface Props {
 
 const { page, posts, total, allPosts } = Astro.props;
 const breadcrumb = [{ label: 'ホーム', href: '/' }, { label: 'レビュー', href: '/review/' }, { label: `${page}ページ目` }];
-const pagination = { currentPage: page, totalPages: getTotalPages(total), totalItems: total, baseUrl: '/review' };
+const pagination = { currentPage: page, totalPages: getTotalPages(total), totalItems: total, baseUrl: '/review/' };
 ---
 
 <Layout title={`ウイスキーのレビュー一覧（${page}ページ目）`} description="飲んだウイスキーをストレート・ロック・ハイボールで飲み比べたレビューの一覧です。">

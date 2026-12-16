@@ -4,9 +4,11 @@ import Container from '@/components/container/Container.astro';
 import SectionHeading from '@/components/section-heading/SectionHeading.astro';
 import ReviewPostList from '@/components/pages/review/ReviewPostList.astro';
 import ComparePostList from '@/components/pages/compare/ComparePostList.astro';
+import Pagination from '@/components/pagination/Pagination.astro';
 import Flag from '@/components/flag/Flag.astro';
 import { getCollection } from 'astro:content';
 import { getSortedReviewPosts } from '@/utils/review/posts';
+import { getTotalPages, slicePage } from '@/utils/review/pagination';
 import { reviewCategories } from '@/data/review/category';
 import { reviewTags } from '@/data/review/tag';
 import { getReviewCategoryLink, getReviewTagLink } from '@/utils/review/slugs';
@@ -16,7 +18,9 @@ import { SITE_NAME, SITE_NAME_JA, SITE_URL, SITE_DESCRIPTION } from '@/data/site
 
 const reviewPosts = await getCollection('review', ({ data }) => data.draft === false);
 const sortedPosts = getSortedReviewPosts(reviewPosts);
-const latest = sortedPosts.slice(0, 12);
+const latest = slicePage(sortedPosts, 1);
+// 新着レビューはレビュー一覧の 1 ページ目と同じ内容なので、一覧へのボタンは置かず、そのまま 2 ページ目（/review/page/2/）へ送る
+const pagination = { currentPage: 1, totalPages: getTotalPages(sortedPosts.length), totalItems: sortedPosts.length, baseUrl: '/review/' };
 
 // 比較記事は新着 3 本だけ出す。公開中の記事が無ければセクションごと出さない
 const comparePosts = await getComparePosts();
@@ -56,12 +60,10 @@ const websiteLd = {
     <Container>
       <div class="section-head">
         <SectionHeading ja="新着レビュー" />
-        <a href="/review/" class="more">すべてのレビュー（{reviewPosts.length}本）</a>
+        <p class="total">全{reviewPosts.length}本</p>
       </div>
       <ReviewPostList reviewPosts={latest} />
-      <div class="section-foot">
-        <a href="/review/" class="button">すべてのレビューを見る</a>
-      </div>
+      <Pagination pagination={pagination} />
     </Container>
   </section>
 
@@ -71,7 +73,7 @@ const websiteLd = {
         <Container>
           <div class="section-head">
             <SectionHeading ja="飲み比べ" />
-            <a href={COMPARE_LIST_LINK} class="more more-compare">すべての飲み比べ（{comparePosts.length}本）</a>
+            <a href={COMPARE_LIST_LINK} class="more">すべての飲み比べ（{comparePosts.length}本）</a>
           </div>
           <ComparePostList comparePosts={latestCompare} />
         </Container>
@@ -133,50 +135,19 @@ const websiteLd = {
     gap: 2rem;
   }
 
+  .total,
   .more {
     font-size: 1.3rem;
     font-weight: 700;
     color: var.$c-text-gray;
     white-space: nowrap;
     padding-bottom: 0.6rem;
+  }
 
-    @include mixin.sp {
-      display: none;
-    }
-
+  .more {
     @include mixin.hover {
       &:hover {
         color: var.$c-main;
-      }
-    }
-  }
-
-  // 飲み比べは下にボタンを置かないので、スマホでも見出し横のリンクを残す
-  .more-compare {
-    @include mixin.sp {
-      display: block;
-    }
-  }
-
-  .section-foot {
-    margin-top: 4rem;
-    text-align: center;
-  }
-
-  .button {
-    display: inline-block;
-    padding: 1.4rem 3.2rem;
-    border-radius: 0.4rem;
-    background-color: var.$c-main;
-    color: #fff;
-    font-size: 1.4rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    transition: opacity 0.2s;
-
-    @include mixin.hover {
-      &:hover {
-        opacity: 0.85;
       }
     }
   }

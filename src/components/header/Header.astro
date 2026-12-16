@@ -1,15 +1,19 @@
 ---
 // 固定ヘッダー。PC はメニューをホバーでドロップダウン、SP はハンバーガーで開くパネル。
 // 「産地から探す」「種類から探す」の中身はサイドバーの Widget と同じ（記事があるものだけ、本数つき）
+// 「飲み比べ」は比較記事の一覧へのリンク。公開中の比較記事が無いと一覧ページ自体が作られないので、そのときは出さない
 import imgProfile from '@/assets/images/profile.png';
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { reviewCategories } from '@/data/review/category';
 import { reviewTags } from '@/data/review/tag';
 import { getReviewCategoryLink, getReviewTagLink } from '@/utils/review/slugs';
+import { getComparePosts } from '@/utils/compare/posts';
+import { COMPARE_LIST_LINK } from '@/utils/compare/slugs';
 import Flag from '@/components/flag/Flag.astro';
 
 const posts = await getCollection('review', ({ data }) => data.draft === false);
+const hasCompare = (await getComparePosts()).length > 0;
 
 const regions = reviewCategories
   .map((category) => ({ ...category, count: posts.filter((post) => post.data.category === category.slug).length }))
@@ -32,8 +36,15 @@ const types = reviewTags
         <a href="/" class="link">ホーム</a>
       </li>
       <li class="item">
-        <a href="/review" class="link">レビュー一覧</a>
+        <a href="/review/" class="link">レビュー一覧</a>
       </li>
+      {
+        hasCompare && (
+          <li class="item">
+            <a href={COMPARE_LIST_LINK} class="link">飲み比べ</a>
+          </li>
+        )
+      }
       <li class="item has-menu">
         <button type="button" class="link trigger" aria-expanded="false" aria-controls="menu-regions" data-menu-trigger>
           産地から探す<span class="chev" aria-hidden="true"></span>
@@ -217,6 +228,12 @@ const types = reviewTags
     letter-spacing: .08em;
     color: var.$c-text;
     transition: background-color 0.2s, color 0.2s;
+
+    // タブレット幅では項目が並びきらずロゴにくっつくので、余白を詰める
+    @media (min-width: 769px) and (max-width: 900px) {
+      padding: 0.8rem 0.6rem;
+      letter-spacing: .04em;
+    }
 
     @include mixin.hover {
       &:hover {

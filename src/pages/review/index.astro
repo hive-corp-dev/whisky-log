@@ -8,7 +8,7 @@ import { getTotalPages, slicePage } from '@/utils/review/pagination';
 const reviewPosts = await getCollection('review', ({ data }) => data.draft === false);
 const sortedPosts = getSortedReviewPosts(reviewPosts);
 const breadcrumb = [{ label: 'ホーム', href: '/' }, { label: 'レビュー' }];
-const pagination = { currentPage: 1, totalPages: getTotalPages(sortedPosts.length), totalItems: sortedPosts.length, baseUrl: '/review' };
+const pagination = { currentPage: 1, totalPages: getTotalPages(sortedPosts.length), totalItems: sortedPosts.length, baseUrl: '/review/' };
 ---
 
 <Layout title="ウイスキーのレビュー一覧" description="飲んだウイスキーをストレート・ロック・ハイボールで飲み比べたレビューの一覧です。">

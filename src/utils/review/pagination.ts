@@ -5,7 +5,7 @@ export interface ReviewPagination {
   currentPage: number;
   totalPages: number;
   totalItems: number;
-  /** 1 ページ目の URL（末尾スラッシュなし）。2 ページ目以降は `${baseUrl}/page/${n}` */
+  /** 1 ページ目の URL（末尾スラッシュあり）。2 ページ目以降は `${baseUrl}page/${n}/` */
   baseUrl: string;
 }
 
@@ -16,7 +16,7 @@ export const slicePage = <T>(items: T[], page: number): T[] =>
   items.slice((page - 1) * REVIEW_PER_PAGE, page * REVIEW_PER_PAGE);
 
 export const getPageUrl = (baseUrl: string, page: number): string =>
-  page <= 1 ? `${baseUrl}/` : `${baseUrl}/page/${page}/`;
+  page <= 1 ? baseUrl : `${baseUrl}page/${page}/`;
 
 /** 2 ページ目以降のページ番号（getStaticPaths 用） */
 export const getRestPages = (count: number): number[] => {

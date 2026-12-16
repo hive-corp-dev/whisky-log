@@ -31,7 +31,7 @@ interface Props {
 
 const { category, page, posts, total, allPosts } = Astro.props;
 const title = `${category.label}ウイスキーのレビュー一覧`;
-const breadcrumb = [{ label: 'ホーム', href: '/' }, { label: 'レビュー', href: '/review/' }, { label: category.label, href: getReviewCategoryLink(category.slug) + '/' }, { label: `${page}ページ目` }];
+const breadcrumb = [{ label: 'ホーム', href: '/' }, { label: 'レビュー', href: '/review/' }, { label: category.label, href: getReviewCategoryLink(category.slug) }, { label: `${page}ページ目` }];
 const pagination = { currentPage: page, totalPages: getTotalPages(total), totalItems: total, baseUrl: getReviewCategoryLink(category.slug) };
 ---
 
