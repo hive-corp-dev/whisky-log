@@ -594,8 +594,8 @@
     "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img319/3-deacon_1.jpg?_ex=400x400",
     "shopName": "酒類の総合専門店 フェリシティー",
     "reviewAverage": 5,
-    "reviewCount": 3,
-    "fetchedAt": "2026-10-17T07:28:03.954Z"
+    "reviewCount": 4,
+    "fetchedAt": "2026-12-16T06:41:10.518Z"
   },
   "hakushu": {
     "query": "{\"keyword\":\"サントリー 白州 シングルモルト 700ml\",\"volume\":700}",
@@ -631,23 +631,23 @@
     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-the-glenlivet-vt18%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10001267%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-the-glenlivet-vt18%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10001267%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
     "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img034/05ee94c0afa2c89eb_1.jpg?_ex=400x400",
-    "shopName": "酒類の総合専門��� フェリシティー",
+    "shopName": "酒類の総合専門店 フェリシティー",
     "reviewAverage": 4.8,
     "reviewCount": 55,
     "fetchedAt": "2026-10-19T06:22:10.526Z"
   },
   "the-deacon-black": {
-    "query": "{\"keyword\":\"ディーコン ブラック ブレンデッド スコッチ 700ml\",\"volume\":700}",
-    "itemCode": "whisky:10008679",
-    "itemName": "【全品P3倍 10/25限定】ザ ディーコン ブラック 40度 700ml スコッチ ブレンデッド ウイスキー THE DEACON BLACK scotch whisky 長S",
-    "itemPrice": 3470,
-    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00scs56.60j6wc6f.g00scs56.60j6xaf1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhisky%2F510969%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhisky%2Fi%2F10008679%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
-    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00scs56.60j6wc6f.g00scs56.60j6xaf1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhisky%2F510969%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhisky%2Fi%2F10008679%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
-    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/whisky/cabinet/rakuten79/510969_500_2.jpg?_ex=400x400",
-    "shopName": "ウイスキー専門店 WHISKY LIFE",
-    "reviewAverage": 0,
-    "reviewCount": 0,
-    "fetchedAt": "2026-10-25T11:40:20.617Z"
+    "query": "{\"itemCode\":\"ledled:10043077\"}",
+    "itemCode": "ledled:10043077",
+    "itemName": "ザ ディーコン ブラック ブレンデッド スコッチウイスキー 40度 700ml",
+    "itemPrice": 3230,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-deacon-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10043077%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-deacon-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10043077%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img331/3-deacon-b_1.jpg?_ex=400x400",
+    "shopName": "酒類の総合専門店 フェリシティー",
+    "reviewAverage": 5,
+    "reviewCount": 1,
+    "fetchedAt": "2026-12-16T06:41:37.974Z"
   },
   "black-nikka-deep-blend": {
     "query": "{\"keyword\":\"ブラックニッカ ディープブレンド 700ml\",\"volume\":700}",
@@ -674,5 +674,96 @@
     "reviewAverage": 4.86,
     "reviewCount": 7,
     "fetchedAt": "2026-10-29T10:52:42.680Z"
+  },
+  "glen-grant-10": {
+    "query": "{\"itemCode\":\"ledled:10013210\"}",
+    "itemCode": "ledled:10013210",
+    "itemName": "グレングラント 10年 40度 正規 箱付 700ml",
+    "itemPrice": 3710,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-glengrant-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10013210%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-glengrant-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10013210%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img032/3-glengrant-10_1.jpg?_ex=400x400",
+    "shopName": "酒類の総合専門店 フェリシティー",
+    "reviewAverage": 4.4,
+    "reviewCount": 25,
+    "fetchedAt": "2026-12-16T06:12:27.364Z"
+  },
+  "green-spot": {
+    "query": "{\"itemCode\":\"3line:10006145\"}",
+    "itemCode": "3line:10006145",
+    "itemName": "《正規・箱入り》グリーンスポット 40度 700ml PJ【ウイスキー】",
+    "itemPrice": 4990,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t7pv6.60j6w401.g00t7pv6.60j6x415/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F3line%2Fw000000319%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F3line%2Fi%2F10006145%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t7pv6.60j6w401.g00t7pv6.60j6x415/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F3line%2Fw000000319%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F3line%2Fi%2F10006145%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/3line/cabinet/06470531/11169963/w000000319-1.jpg?_ex=400x400",
+    "shopName": "リカーズ スリーライン",
+    "reviewAverage": 0,
+    "reviewCount": 0,
+    "fetchedAt": "2026-12-16T06:42:31.351Z"
+  },
+  "bushmills-12": {
+    "query": "{\"itemCode\":\"ledled:10034476\"}",
+    "itemCode": "ledled:10034476",
+    "itemName": "ブッシュミルズ シングルモルト 12年 アイリッシュウイスキー 40度 正規 箱付 700ml 包装不可",
+    "itemPrice": 6380,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-bush-06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10034476%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-bush-06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10034476%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img172/3-bush-06_1.jpg?_ex=400x400",
+    "shopName": "酒類の総合専門店 フェリシティー",
+    "reviewAverage": 4.75,
+    "reviewCount": 4,
+    "fetchedAt": "2026-12-16T06:59:21.152Z"
+  },
+  "nikka-coffey-malt": {
+    "query": "{\"itemCode\":\"liquorsbest:10022072\"}",
+    "itemCode": "liquorsbest:10022072",
+    "itemName": "正規品 ニッカ カフェモルト 45度 700ml_[リカーズベスト]_[全品ヤマト宅急便配送]",
+    "itemPrice": 5280,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rrb56.60j6w791.g00rrb56.60j6xa9c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquorsbest%2F105207601%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquorsbest%2Fi%2F10022072%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rrb56.60j6w791.g00rrb56.60j6xa9c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquorsbest%2F105207601%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquorsbest%2Fi%2F10022072%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquorsbest/cabinet/op19/105207601.jpg?_ex=400x400",
+    "shopName": "リカーズベスト",
+    "reviewAverage": 5,
+    "reviewCount": 5,
+    "fetchedAt": "2026-12-16T07:15:40.626Z"
+  },
+  "johnnie-walker-black-label": {
+    "query": "{\"itemCode\":\"ledled:10004053\"}",
+    "itemCode": "ledled:10004053",
+    "itemName": "ジョニーウォーカー ブラックラベル（黒ラベル） 12年 40度 正規 箱なし 700ml",
+    "itemPrice": 2575,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-johnnie-walker-black-nb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10004053%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-johnnie-walker-black-nb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10004053%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img033/46c2fdf5d133d687f_1.jpg?_ex=400x400",
+    "shopName": "酒類���総合専門店 フェリシティー",
+    "reviewAverage": 4.5,
+    "reviewCount": 16,
+    "fetchedAt": "2026-12-16T07:26:30.293Z"
+  },
+  "chivas-regal-12": {
+    "query": "{\"itemCode\":\"ledled:10003499\"}",
+    "itemCode": "ledled:10003499",
+    "itemName": "シーバスリーガル 12年 40度 箱なし 700ml 正規",
+    "itemPrice": 2840,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-chivas-regal-vt12-p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10003499%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-chivas-regal-vt12-p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10003499%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img032/67153e087c48e6f78_1.jpg?_ex=400x400",
+    "shopName": "酒類の総合専門店 フェリシティー",
+    "reviewAverage": 4.66,
+    "reviewCount": 91,
+    "fetchedAt": "2026-12-16T07:27:59.868Z"
+  },
+  "dewars-12": {
+    "query": "{\"itemCode\":\"ledled:10019979\"}",
+    "itemCode": "ledled:10019979",
+    "itemName": "デュワーズ 12年 40度 700ml 正規 箱なし",
+    "itemPrice": 2343,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-dewars-w-vt12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10019979%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-dewars-w-vt12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10019979%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img032/3-dewars-w-vt12_1.jpg?_ex=400x400",
+    "shopName": "酒類の総合専門店 フェリシティー",
+    "reviewAverage": 4.4,
+    "reviewCount": 15,
+    "fetchedAt": "2026-12-16T08:02:16.143Z"
   }
 }
