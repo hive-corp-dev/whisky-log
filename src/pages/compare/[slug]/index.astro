@@ -11,6 +11,7 @@ import Breadcrumb from "@/components/breadcrumb/Breadcrumb.astro";
 import { getComparePosts } from "@/utils/compare/posts";
 import { COMPARE_LIST_LINK } from "@/utils/compare/slugs";
 import { SITE_URL } from "@/data/siteData";
+import { buildArticleLd } from "@/utils/seo/articleLd";
 
 export async function getStaticPaths() {
   const posts = await getComparePosts();
@@ -43,10 +44,22 @@ const breadcrumbLd = {
     ...(item.href ? { item: new URL(item.href, SITE_URL).toString() } : {}),
   })),
 };
+
+// 記事用の構造化データ。about には比較した銘柄の正式名を入れる
+const articleLd = buildArticleLd({
+  url: new URL(Astro.url.pathname, SITE_URL).toString(),
+  title,
+  description,
+  image: ogImage,
+  publishedAt,
+  updatedAt,
+  about: related.map((r) => r.data.name ?? r.data.title),
+});
 ---
 
 <Layout title={title} description={description} ogImage={ogImage} ogType="article">
   <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(articleLd)} />
 
   <div class="content">
     <Breadcrumb items={breadcrumb} />

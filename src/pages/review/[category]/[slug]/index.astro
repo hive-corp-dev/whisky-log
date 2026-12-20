@@ -11,6 +11,7 @@ import { SITE_NAME, SITE_URL } from "@/data/siteData";
 import { getReviewCategoryData } from "@/utils/review/category";
 import { getReviewCategoryLink } from "@/utils/review/slugs";
 import { getSortedReviewPosts } from "@/utils/review/posts";
+import { buildArticleLd } from "@/utils/seo/articleLd";
 
 export async function getStaticPaths() {
   const reviewPosts = await getCollection('review', ({ data }) => data.draft === false);
@@ -44,8 +45,8 @@ const breadcrumb = [
 const ogImageAsset = await getImage({ src: image, width: 1200, format: 'jpg' });
 const ogImage = Astro.site ? new URL(ogImageAsset.src, Astro.site).toString() : undefined;
 
-// 構造化データは BreadcrumbList のみ。以前は Product.review（reviewRating 付き）も出していたが、
-// 検索結果に星が表示されるのをやめるため 2026-10-26 に削除した。
+// 構造化データは BreadcrumbList と Article。以前は Product.review（reviewRating 付き）も出していたが、
+// 検索結果に星が表示されるのをやめるため 2026-10-26 に削除した。Article には評価を入れない。
 const breadcrumbLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -56,10 +57,21 @@ const breadcrumbLd = {
     ...(item.href ? { item: new URL(item.href, SITE_URL).toString() } : {}),
   })),
 };
+
+const articleLd = buildArticleLd({
+  url: new URL(Astro.url.pathname, SITE_URL).toString(),
+  title,
+  description,
+  image: ogImage,
+  publishedAt,
+  updatedAt,
+  about: name ? [name] : [],
+});
 ---
 
 <Layout title={title} description={description} ogImage={ogImage} ogType="article">
   <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(articleLd)} />
 
   <div class="content">
     <Breadcrumb items={breadcrumb} />
