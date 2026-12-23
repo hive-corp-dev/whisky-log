@@ -1,6 +1,6 @@
 // レビュー記事（src/content/review/*.mdx）をコンパイルする前にソースを書き換え、
 // 「## 飲み方別の評価」セクションの直後（次の h2 の手前）に主商品の購入ボックス
-//   <AffiliateBox id={slug} title={name} keyword={searchKeyword} />
+//   <AffiliateBox id={slug} title={name} keyword={searchKeyword} links={links} />
 // を差し込む Vite プラグイン。基本情報の下と記事末尾のボックスは PostContent.astro 側。
 // Astro 7 の既定 Markdown プロセッサ（satteri）は remark プラグインを通さないので、ソース文字列の段階で入れている。
 // affiliate: false の記事には入れない。
@@ -32,7 +32,9 @@ export default function viteMidAffiliate() {
       const next = lines.findIndex((l, i) => i > start && /^##\s+/.test(l));
       if (next === -1) return null;
 
-      const box = `<AffiliateBox id="${slug}" title={${JSON.stringify(String(title))}} keyword={${JSON.stringify(String(keyword))}} />`;
+      // frontmatter の links（商品ページへの直リンク）があれば、基本情報の下・記事末尾のボックスと同じく引き継ぐ
+      const links = fm.links ? ` links={${JSON.stringify(fm.links)}}` : "";
+      const box = `<AffiliateBox id="${slug}" title={${JSON.stringify(String(title))}} keyword={${JSON.stringify(String(keyword))}}${links} />`;
       lines.splice(next, 0, box, "");
       return { code: lines.join("\n"), map: null };
     },
