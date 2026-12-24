@@ -100,6 +100,8 @@ const getJson = (url) =>
         },
       },
       (res) => {
+        // チャンクの境目で日本語（マルチバイト）が切れると文字化けするので、UTF-8 として受け取る
+        res.setEncoding("utf8");
         let body = "";
         res.on("data", (c) => (body += c));
         res.on("end", () => {

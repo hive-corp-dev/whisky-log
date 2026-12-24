@@ -735,7 +735,7 @@
     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-johnnie-walker-black-nb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10004053%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8is6.60j6w1b3.g00q8is6.60j6xb8b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2F3-johnnie-walker-black-nb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2Fi%2F10004053%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
     "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img033/46c2fdf5d133d687f_1.jpg?_ex=400x400",
-    "shopName": "酒類���総合専門店 フェリシティー",
+    "shopName": "酒類の総合専門店 フェリシティー",
     "reviewAverage": 4.5,
     "reviewCount": 16,
     "fetchedAt": "2026-12-16T07:26:30.293Z"
@@ -765,5 +765,31 @@
     "reviewAverage": 4.4,
     "reviewCount": 15,
     "fetchedAt": "2026-12-16T08:02:16.143Z"
+  },
+  "mars-outdoor-lovers": {
+    "query": "{\"itemCode\":\"sakaeyahonten:10007885\"}",
+    "itemCode": "sakaeyahonten:10007885",
+    "itemName": "本坊酒造 マルスウイスキー for アウトドアラバーズ 46% 700ml",
+    "itemPrice": 3790,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tf9f6.60j6w0bf.g00tf9f6.60j6x83a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakaeyahonten%2Foutdoor_mars%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsakaeyahonten%2Fi%2F10007885%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tf9f6.60j6w0bf.g00tf9f6.60j6x83a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakaeyahonten%2Foutdoor_mars%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsakaeyahonten%2Fi%2F10007885%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/sakaeyahonten/cabinet/scotchwisky/10355389/outdoor_mars01.jpg?_ex=400x400",
+    "shopName": "Sakeiro net shop 栄家本店",
+    "reviewAverage": 0,
+    "reviewCount": 0,
+    "fetchedAt": "2026-12-24T07:43:14.300Z"
+  },
+  "glen-grant-arboralis-cask-strength": {
+    "query": "{\"keyword\":\"グレングラント アルボラリス カスクストレングス 700ml\",\"volume\":700}",
+    "itemCode": "whisky:10008187",
+    "itemName": "【全品P5倍 12/25限定】グレングラント アルボラリス カスクストレングス 700ml 58度 スコッチ スペイサイド シングルモルト ウイスキー 長S",
+    "itemPrice": 6050,
+    "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00scs56.60j6wc6f.g00scs56.60j6xaf1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhisky%2F520860%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhisky%2Fi%2F10008187%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00scs56.60j6wc6f.g00scs56.60j6xaf1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhisky%2F520860%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhisky%2Fi%2F10008187%2F&rafcid=wsc_i_is_aad9bb87-088a-4109-9df2-3d1b730a70da",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/whisky/cabinet/rakuten65/520860_500.jpg?_ex=400x400",
+    "shopName": "ウイスキー専門店 WHISKY LIFE",
+    "reviewAverage": 4,
+    "reviewCount": 1,
+    "fetchedAt": "2026-12-24T08:00:05.739Z"
   }
 }
